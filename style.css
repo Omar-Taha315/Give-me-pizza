@@ -1,0 +1,22 @@
+
+#Name{
+    color: darkblue;
+    text-align: center;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+#School{
+    color: darkblue;
+    text-align: center;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+#Need{
+    color: red;
+    text-align: center;
+}
+#Image{
+    align-content: center;
+}
+a{
+    text-align: center;
+}
